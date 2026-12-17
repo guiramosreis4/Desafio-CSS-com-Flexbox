@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube - Desafio CSS com Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Ícones do Font Awesome para facilitar o visual -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR (HEADER) -->
+  <header class="header">
+    <div class="header-left">
+      <button class="icon-btn"><i class="fa-solid fa-bars"></i></button>
+      <div class="logo">
+        <i class="fa-brands fa-youtube"></i>
+        <span>YouTube<sup>BR</sup></span>
+      </div>
+    </div>
+
+    <div class="header-center">
+      <div class="search-box">
+        <input type="text" placeholder="Pesquisar">
+        <button class="search-icon-keyboard"><i class="fa-regular fa-keyboard"></i></button>
+        <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <button class="icon-btn notification">
+        <i class="fa-regular fa-bell"></i>
+        <span class="badge">9+</span>
+      </button>
+      <div class="avatar-user">G</div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="container">
+    
+    <!-- COLUNA ESQUERDA: VÍDEO + INFO -->
+    <section class="primary-column">
+      <div class="video-player">
+        <img src="image5.jpg" alt="Player do vídeo">
+        <div class="quote-overlay">
+          <p>No eye has seen, no ear has heard,<br>and no mind has imagined<br>what God has prepared<br>for those who love him.</p>
+          <span>1 Corinthians 2:9</span>
+        </div>
+      </div>
+
+      <h1 class="video-title">8 Hour Worship Piano for Sleep & Deep Rest (not AI)</h1>
+
+      <div class="video-meta-bar">
+        <!-- Info do Canal -->
+        <div class="channel-info">
+          <div class="channel-avatar">M</div>
+          <div class="channel-text">
+            <strong>MYCHA</strong>
+            <span>10,8 mil inscritos</span>
+          </div>
+          <button class="btn-subscribe">
+            <i class="fa-regular fa-bell"></i>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="video-actions">
+          <div class="like-dislike-group">
+            <button class="action-pill"><i class="fa-regular fa-thumbs-up"></i> 1,2 mil</button>
+            <button class="action-pill"><i class="fa-regular fa-thumbs-down"></i></button>
+          </div>
+          <button class="action-pill"><i class="fa-solid fa-share"></i></button>
+          <button class="action-pill"><i class="fa-solid fa-wand-magic-sparkles"></i></button>
+          <button class="action-pill"><i class="fa-regular fa-bookmark"></i></button>
+          <button class="action-pill"><i class="fa-solid fa-ellipsis"></i></button>
+        </div>
+      </div>
+
+      <!-- Caixa de Visualizações / Descrição -->
+      <div class="description-box">
+        <strong>69 mil visualizações há 2 sem • 1,6 mil pontos de hype</strong>
+        <p>Música instrumental no piano para momentos de oração, descanso profundo e sono tranquilo.</p>
+      </div>
+    </section>
+
+
+      </div>
+
+      <!-- Lista de Vídeos Sugeridos -->
+      <div class="related-list">
+        
+        <article class="related-item">
+          <div class="thumb">
+            <img src="image 1.jpg" alt="Thumb">
+            <span class="duration">4:05:00</span>
+          </div>
+          <div class="related-info">
+            <h3>you can rest here tonight... (relaxing zelda music & ...</h3>
+            <p>Lost Woods</p>
+            <p>371 mil • há 1 mês</p>
+          </div>
+        </article>
+
+        <article class="related-item">
+          <div class="thumb">
+            <img src="image2.jpg" alt="Thumb">
+            <span class="duration">52:21</span>
+          </div>
+          <div class="related-info">
+            <h3>Escute essa adoração quando a ansiedade estiver ...</h3>
+            <p>Sara Giulia</p>
+            <p>575 mil • há 2 meses</p>
+          </div>
+        </article>
+
+        <article class="related-item">
+          <div class="thumb">
+            <img src="image3.jpg" alt="Thumb">
+            <span class="duration">34:15</span>
+          </div>
+          <div class="related-info">
+            <h3>Tudo o que você precisa saber antes de Vingadores: ...</h3>
+            <p>PrimeTechBR</p>
+            <p>95 • há 2 dias</p>
+          </div>
+        </article>
+
+        <article class="related-item">
+          <div class="thumb">
+            <img src="image4.jpg" alt="Thumb">
+            <span class="duration">3:09:51</span>
+          </div>
+          <div class="related-info">
+            <h3>hard work pays off, let's be productive (focus playlist to g...</h3>
+            <p>taami study.</p>
+            <p>2,1 mi • há 5 meses</p>
+          </div>
+        </article>
+
+      </div>
+    </aside>
+
+  </main>
+
+</body>
+</html>
